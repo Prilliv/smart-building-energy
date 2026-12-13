@@ -11,13 +11,13 @@ smart-building-energy/
 ├── requirements.txt
 ├── README.md
 ├── src/
-│   ├── data_generator.py      # Симулятор IoT-датчиків
-│   ├── train_model.py         # Навчання LSTM
-│   ├── realtime_engine.py     # Real-time inference + anomaly detection
-│   ├── main.py                # Головний скрипт (генерація + навчання + демо)
-│   └── api.py                 # FastAPI сервер
-├── data/                      # Згенеровані дані (створюється автоматично)
-└── models/                    # Збережені моделі
+│   ├── data_generator.py      
+│   ├── train_model.py         
+│   ├── realtime_engine.py     
+│   ├── main.py                
+│   └── api.py                
+├── data/                      
+└── models/                    
 ```
 
 ## Метрики успіху
